@@ -2,6 +2,30 @@
 
 Sistema de gestión de formularios dinámicos con generación automática de APIs, visualización de datos y dashboards personalizables.
 
+## 🚀 Inicio Rápido
+
+¿Quieres probar la aplicación en local? **[Ver QUICKSTART.md](./QUICKSTART.md)**
+
+```bash
+# Setup automático
+./scripts/start-local.sh
+
+# Terminal 1: Backend
+cd backend && source venv/bin/activate && python src/main.py
+
+# Terminal 2: Frontend
+cd frontend && npm run dev
+```
+
+Abre http://localhost:5173 y usa cualquier email/password para login.
+
+**Documentación completa:**
+- 📚 [Desarrollo Local](./DEVELOPMENT.md)
+- 🏗️ [Arquitectura](./ARCHITECTURE.md)
+- 🚀 [Despliegue AWS](./DEPLOYMENT.md)
+
+---
+
 ## 🏗️ Arquitectura
 
 ### Stack Tecnológico
