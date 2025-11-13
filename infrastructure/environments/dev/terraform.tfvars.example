@@ -1,0 +1,30 @@
+# AWS Configuration
+aws_region = "us-east-1"
+
+# Project Configuration
+project_name = "sierralab-apimanager"
+environment  = "dev"
+
+# Network Configuration
+vpc_cidr = "10.0.0.0/16"
+
+# Database Configuration
+db_name           = "apimanager"
+db_username       = "dbadmin"
+db_instance_count = 1
+db_min_capacity   = 0.5  # ACU
+db_max_capacity   = 2    # ACU
+
+# CloudFront Configuration
+cloudfront_price_class = "PriceClass_100" # US, Canada, Europe
+
+# Cognito Configuration
+cognito_callback_urls = [
+  "http://localhost:5173",
+  "http://localhost:5173/callback"
+]
+
+cognito_logout_urls = [
+  "http://localhost:5173",
+  "http://localhost:5173/logout"
+]
